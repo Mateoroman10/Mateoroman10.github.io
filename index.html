@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roadmap de Carrera</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+<body>
+    <div class="main-container">
+        <header class="header-container">
+            <h1 class="header-title">Roadmap de Carrera</h1>
+            <p class="header-subtitle">Ingeniería Informática - Universidad Nacional de La Matanza (UNLaM)</p>
+            <div class="progress-bar-full">
+                <div class="progress-bar-fill"></div>
+            </div>
+            <p class="progress-text">0% completado</p>
+        </header>
+
+        <div class="stats-container">
+            <div class="stat-card">
+                <span id="completed-count" class="stat-number">0</span>
+                <span class="stat-label">Aprobadas</span>
+            </div>
+            <div class="stat-card">
+                <span id="available-count" class="stat-number">0</span>
+                <span class="stat-label">Disponibles</span>
+            </div>
+            <div class="stat-card">
+                <span id="total-count" class="stat-number">0</span>
+                <span class="stat-label">Total</span>
+            </div>
+        </div>
+
+        <button id="reset-button" class="reset-button">Reiniciar Progreso</button>
+
+        <section class="year-container">
+            <h2 class="year-title">Primer Año</h2>
+            <div class="subjects-list">
+                <div class="subject" id="3621" data-code="3621" data-name="Matemática Discreta">
+                    <div class="subject-header">
+                        <span class="subject-code">3621</span>
+                    </div>
+                    <span class="subject-name">Matemática Discreta</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3622" data-code="3622" data-name="Análisis Matemático I">
+                    <div class="subject-header">
+                        <span class="subject-code">3622</span>
+                    </div>
+                    <span class="subject-name">Análisis Matemático I</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3623" data-code="3623" data-name="Programación Inicial">
+                    <div class="subject-header">
+                        <span class="subject-code">3623</span>
+                    </div>
+                    <span class="subject-name">Programación Inicial</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3624" data-code="3624" data-name="Introducción a los Sistemas de Información">
+                    <div class="subject-header">
+                        <span class="subject-code">3624</span>
+                    </div>
+                    <span class="subject-name">Introducción a los Sistemas de Información</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3625" data-code="3625" data-name="Sistemas de Numeración">
+                    <div class="subject-header">
+                        <span class="subject-code">3625</span>
+                    </div>
+                    <span class="subject-name">Sistemas de Numeración</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3626" data-code="3626" data-name="Principios de Calidad de Software">
+                    <div class="subject-header">
+                        <span class="subject-code">3626</span>
+                    </div>
+                    <span class="subject-name">Principios de Calidad de Software</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3627" data-code="3627" data-name="Álgebra y Geometría Analítica I">
+                    <div class="subject-header">
+                        <span class="subject-code">3627</span>
+                    </div>
+                    <span class="subject-name">Álgebra y Geometría Analítica I</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3628" data-code="3628" data-name="Física I" data-prereqs="3622">
+                    <div class="subject-header">
+                        <span class="subject-code">3628</span>
+                    </div>
+                    <span class="subject-name">Física I</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3629" data-code="3629" data-name="Programación Estructurada Básica" data-prereqs="3623">
+                    <div class="subject-header">
+                        <span class="subject-code">3629</span>
+                    </div>
+                    <span class="subject-name">Programación Estructurada Básica</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3630" data-code="3630" data-name="Introducción a la Gestión de Requisitos" data-prereqs="3624">
+                    <div class="subject-header">
+                        <span class="subject-code">3630</span>
+                    </div>
+                    <span class="subject-name">Introducción a la Gestión de Requisitos</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3631" data-code="3631" data-name="Fundamentos de Sistemas Embebidos" data-prereqs="3625">
+                    <div class="subject-header">
+                        <span class="subject-code">3631</span>
+                    </div>
+                    <span class="subject-name">Fundamentos de Sistemas Embebidos</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3632" data-code="3632" data-name="Introducción a los Proyectos Informáticos">
+                    <div class="subject-header">
+                        <span class="subject-code">3632</span>
+                    </div>
+                    <span class="subject-name">Introducción a los Proyectos Informáticos</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="year-container">
+            <h2 class="year-title">Segundo Año</h2>
+            <div class="subjects-list">
+                <div class="subject" id="3633" data-code="3633" data-name="Análisis Matemático II" data-prereqs="3622">
+                    <div class="subject-header">
+                        <span class="subject-code">3633</span>
+                    </div>
+                    <span class="subject-name">Análisis Matemático II</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3634" data-code="3634" data-name="Física II" data-prereqs="3628">
+                    <div class="subject-header">
+                        <span class="subject-code">3634</span>
+                    </div>
+                    <span class="subject-name">Física II</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3635" data-code="3635" data-name="Tópicos de Programación" data-prereqs="3629,3621">
+                    <div class="subject-header">
+                        <span class="subject-code">3635</span>
+                    </div>
+                    <span class="subject-name">Tópicos de Programación</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3636" data-code="3636" data-name="Bases de Datos" data-prereqs="3629,3621">
+                    <div class="subject-header">
+                        <span class="subject-code">3636</span>
+                    </div>
+                    <span class="subject-name">Bases de Datos</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3637" data-code="3637" data-name="Análisis de Sistemas" data-prereqs="3630">
+                    <div class="subject-header">
+                        <span class="subject-code">3637</span>
+                    </div>
+                    <span class="subject-name">Análisis de Sistemas</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3638" data-code="3638" data-name="Arquitectura de Computadoras" data-prereqs="3631">
+                    <div class="subject-header">
+                        <span class="subject-code">3638</span>
+                    </div>
+                    <span class="subject-name">Arquitectura de Computadoras</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3676" data-code="3676" data-name="Responsabilidad Social Universitaria" data-prereqs="3626">
+                    <div class="subject-header">
+                        <span class="subject-code">3676</span>
+                    </div>
+                    <span class="subject-name">Responsabilidad Social Universitaria</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3639" data-code="3639" data-name="Análisis Matemático III" data-prereqs="3633">
+                    <div class="subject-header">
+                        <span class="subject-code">3639</span>
+                    </div>
+                    <span class="subject-name">Análisis Matemático III</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3640" data-code="3640" data-name="Algoritmos y Estructuras de Datos" data-prereqs="3635">
+                    <div class="subject-header">
+                        <span class="subject-code">3640</span>
+                    </div>
+                    <span class="subject-name">Algoritmos y Estructuras de Datos</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3641" data-code="3641" data-name="Bases de Datos Aplicadas" data-prereqs="3636">
+                    <div class="subject-header">
+                        <span class="subject-code">3641</span>
+                    </div>
+                    <span class="subject-name">Bases de Datos Aplicadas</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3642" data-code="3642" data-name="Principios de Diseño de Sistemas" data-prereqs="3637,3626">
+                    <div class="subject-header">
+                        <span class="subject-code">3642</span>
+                    </div>
+                    <span class="subject-name">Principios de Diseño de Sistemas</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3643" data-code="3643" data-name="Redes de Computadoras" data-prereqs="3638,3634">
+                    <div class="subject-header">
+                        <span class="subject-code">3643</span>
+                    </div>
+                    <span class="subject-name">Redes de Computadoras</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3644" data-code="3644" data-name="Gestión de las Organizaciones" data-prereqs="3632">
+                    <div class="subject-header">
+                        <span class="subject-code">3644</span>
+                    </div>
+                    <span class="subject-name">Gestión de las Organizaciones</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3680" data-code="3680" data-name="Taller de Integración" data-prereqs="3638,3636,3635,3632,3630,3626,3625,3624,3623,3621">
+                    <div class="subject-header">
+                        <span class="subject-code">3680</span>
+                    </div>
+                    <span class="subject-name">Taller de Integración</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="year-container">
+            <h2 class="year-title">Tercer Año</h2>
+            <div class="subjects-list">
+                <div class="subject" id="3645" data-code="3645" data-name="Álgebra y Geometría Analítica II" data-prereqs="3627">
+                    <div class="subject-header">
+                        <span class="subject-code">3645</span>
+                    </div>
+                    <span class="subject-name">Álgebra y Geometría Analítica II</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3646" data-code="3646" data-name="Paradigmas de Programación" data-prereqs="3640,3633">
+                    <div class="subject-header">
+                        <span class="subject-code">3646</span>
+                    </div>
+                    <span class="subject-name">Paradigmas de Programación</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3647" data-code="3647" data-name="Requisitos Avanzados" data-prereqs="3642">
+                    <div class="subject-header">
+                        <span class="subject-code">3647</span>
+                    </div>
+                    <span class="subject-name">Requisitos Avanzados</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3648" data-code="3648" data-name="Diseño de Software" data-prereqs="3642,3636">
+                    <div class="subject-header">
+                        <span class="subject-code">3648</span>
+                    </div>
+                    <span class="subject-name">Diseño de Software</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3649" data-code="3649" data-name="Sistemas Operativos" data-prereqs="3638">
+                    <div class="subject-header">
+                        <span class="subject-code">3649</span>
+                    </div>
+                    <span class="subject-name">Sistemas Operativos</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3650" data-code="3650" data-name="Seguridad de la Información" data-prereqs="3643,3638,3635">
+                    <div class="subject-header">
+                        <span class="subject-code">3650</span>
+                    </div>
+                    <span class="subject-name">Seguridad de la Información</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3675" data-code="3675" data-name="Práctica Profesional Supervisada" data-prereqs="3642">
+                    <div class="subject-header">
+                        <span class="subject-code">3675</span>
+                    </div>
+                    <span class="subject-name">Práctica Profesional Supervisada</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3651" data-code="3651" data-name="Probabilidad y Estadística" data-prereqs="3645,3639,3621">
+                    <div class="subject-header">
+                        <span class="subject-code">3651</span>
+                    </div>
+                    <span class="subject-name">Probabilidad y Estadística</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3652" data-code="3652" data-name="Programación Avanzada" data-prereqs="3641,3646">
+                    <div class="subject-header">
+                        <span class="subject-code">3652</span>
+                    </div>
+                    <span class="subject-name">Programación Avanzada</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3653" data-code="3653" data-name="Arquitectura de Sistemas Software" data-prereqs="3648">
+                    <div class="subject-header">
+                        <span class="subject-code">3653</span>
+                    </div>
+                    <span class="subject-name">Arquitectura de Sistemas Software</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3654" data-code="3654" data-name="Virtualización de Hardware" data-prereqs="3649,3645,3640">
+                    <div class="subject-header">
+                        <span class="subject-code">3654</span>
+                    </div>
+                    <span class="subject-name">Virtualización de Hardware</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3655" data-code="3655" data-name="Auditoria y Legislación" data-prereqs="3650">
+                    <div class="subject-header">
+                        <span class="subject-code">3655</span>
+                    </div>
+                    <span class="subject-name">Auditoria y Legislación</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="year-container">
+            <h2 class="year-title">Cuarto Año</h2>
+            <div class="subjects-list">
+                <div class="subject" id="3656" data-code="3656" data-name="Estadística Aplicada" data-prereqs="3651,3641">
+                    <div class="subject-header">
+                        <span class="subject-code">3656</span>
+                    </div>
+                    <span class="subject-name">Estadística Aplicada</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3657" data-code="3657" data-name="Autómatas y Gramáticas" data-prereqs="3646">
+                    <div class="subject-header">
+                        <span class="subject-code">3657</span>
+                    </div>
+                    <span class="subject-name">Autómatas y Gramáticas</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3658" data-code="3658" data-name="Programación Concurrente" data-prereqs="3654,3646">
+                    <div class="subject-header">
+                        <span class="subject-code">3658</span>
+                    </div>
+                    <span class="subject-name">Programación Concurrente</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3659" data-code="3659" data-name="Gestión Aplic. al Des. de Software I" data-prereqs="3653,3647,3644">
+                    <div class="subject-header">
+                        <span class="subject-code">3659</span>
+                    </div>
+                    <span class="subject-name">Gestión Aplic. al Des. de Software I</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3660" data-code="3660" data-name="Sistemas Operativos Avanzados" data-prereqs="3654">
+                    <div class="subject-header">
+                        <span class="subject-code">3660</span>
+                    </div>
+                    <span class="subject-name">Sistemas Operativos Avanzados</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3661" data-code="3661" data-name="Gestión de Proyectos" data-prereqs="3651,3650,3644">
+                    <div class="subject-header">
+                        <span class="subject-code">3661</span>
+                    </div>
+                    <span class="subject-name">Gestión de Proyectos</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3662" data-code="3662" data-name="Matemática Aplicada" data-prereqs="3651">
+                    <div class="subject-header">
+                        <span class="subject-code">3662</span>
+                    </div>
+                    <span class="subject-name">Matemática Aplicada</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3663" data-code="3663" data-name="Lenguajes y Compiladores" data-prereqs="3657">
+                    <div class="subject-header">
+                        <span class="subject-code">3663</span>
+                    </div>
+                    <span class="subject-name">Lenguajes y Compiladores</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3664" data-code="3664" data-name="Inteligencia Artificial" data-prereqs="3651,3646">
+                    <div class="subject-header">
+                        <span class="subject-code">3664</span>
+                    </div>
+                    <span class="subject-name">Inteligencia Artificial</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3665" data-code="3665" data-name="Gestión Aplicada al Desarrollo de Software II" data-prereqs="3659,3652">
+                    <div class="subject-header">
+                        <span class="subject-code">3665</span>
+                    </div>
+                    <span class="subject-name">Gestión Aplicada al Desarrollo de Software II</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3666" data-code="3666" data-name="Seguridad Aplicada y Forensia" data-prereqs="3655,3652,3649">
+                    <div class="subject-header">
+                        <span class="subject-code">3666</span>
+                    </div>
+                    <span class="subject-name">Seguridad Aplicada y Forensia</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3667" data-code="3667" data-name="Gestión de la Calidad en Procesos de Sistemas" data-prereqs="3647">
+                    <div class="subject-header">
+                        <span class="subject-code">3667</span>
+                    </div>
+                    <span class="subject-name">Gestión de la Calidad en Procesos de Sistemas</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="year-container">
+            <h2 class="year-title">Quinto Año</h2>
+            <div class="subjects-list">
+                <div class="subject" id="3668" data-code="3668" data-name="Inteligencia Artificial Aplicada" data-prereqs="3664,3656">
+                    <div class="subject-header">
+                        <span class="subject-code">3668</span>
+                    </div>
+                    <span class="subject-name">Inteligencia Artificial Aplicada</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3669" data-code="3669" data-name="Innovacion y Emprendedorismo" data-prereqs="3661">
+                    <div class="subject-header">
+                        <span class="subject-code">3669</span>
+                    </div>
+                    <span class="subject-name">Innovacion y Emprendedorismo</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3670" data-code="3670" data-name="Ciencia de Datos" data-prereqs="3664,3656">
+                    <div class="subject-header">
+                        <span class="subject-code">3670</span>
+                    </div>
+                    <span class="subject-name">Ciencia de Datos</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3671" data-code="3671" data-name="Proyecto Final de Carrera*" data-prereqs="3667,3661,3660,3659,3656">
+                    <div class="subject-header">
+                        <span class="subject-code">3671</span>
+                    </div>
+                    <span class="subject-name">Proyecto Final de Carrera*</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3672" data-code="3672" data-name="Electiva I" data-prereqs="3658,3661,3663">
+                    <div class="subject-header">
+                        <span class="subject-code">3672</span>
+                    </div>
+                    <span class="subject-name">Electiva I</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3673" data-code="3673" data-name="Electiva II" data-prereqs="3662,3666">
+                    <div class="subject-header">
+                        <span class="subject-code">3673</span>
+                    </div>
+                    <span class="subject-name">Electiva II</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="3674" data-code="3674" data-name="Electiva III" data-prereqs="3664,3665">
+                    <div class="subject-header">
+                        <span class="subject-code">3674</span>
+                    </div>
+                    <span class="subject-name">Electiva III</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="year-container">
+            <h2 class="year-title">Materias Transversales: Inglés</h2>
+            <div class="subjects-list">
+                <div class="subject" id="901" data-code="901" data-name="Inglés Transversal Nivel I">
+                    <div class="subject-header">
+                        <span class="subject-code">901</span>
+                    </div>
+                    <span class="subject-name">Inglés Transversal Nivel I</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="902" data-code="902" data-name="Inglés Transversal Nivel II" data-prereqs="901">
+                    <div class="subject-header">
+                        <span class="subject-code">902</span>
+                    </div>
+                    <span class="subject-name">Inglés Transversal Nivel II</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="903" data-code="903" data-name="Inglés Transversal Nivel III" data-prereqs="902">
+                    <div class="subject-header">
+                        <span class="subject-code">903</span>
+                    </div>
+                    <span class="subject-name">Inglés Transversal Nivel III</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="904" data-code="904" data-name="Inglés Transversal Nivel IV" data-prereqs="903">
+                    <div class="subject-header">
+                        <span class="subject-code">904</span>
+                    </div>
+                    <span class="subject-name">Inglés Transversal Nivel IV</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="year-container">
+            <h2 class="year-title">Materias Transversales: Computación</h2>
+            <div class="subjects-list">
+                <div class="subject" id="911" data-code="911" data-name="Computación Transversal Nivel I">
+                    <div class="subject-header">
+                        <span class="subject-code">911</span>
+                    </div>
+                    <span class="subject-name">Computación Transversal Nivel I</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+                <div class="subject" id="912" data-code="912" data-name="Computación Transversal Nivel II" data-prereqs="911">
+                    <div class="subject-header">
+                        <span class="subject-code">912</span>
+                    </div>
+                    <span class="subject-name">Computación Transversal Nivel II</span>
+                    <div class="subject-status">
+                        <i class="fas fa-circle status-icon"></i>
+                        <span class="status-text"></span>
+                    </div>
+                    <span class="subject-grade"></span>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div id="gradeModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h3 id="modalSubjectName"></h3>
+            <p>Ingresa la nota (1-10):</p>
+            <input type="text" id="modalGradeInput" placeholder="Nota" maxlength="2">
+            <button id="saveGradeButton">Guardar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
